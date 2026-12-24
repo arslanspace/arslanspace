@@ -2,8 +2,8 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/banner-light.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-dark.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-30fps.webp">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-30fps.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-relaxed.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-relaxed.webp">
   <img alt="Arslan Khalid, Senior Product Designer &amp; Builder. From product thinking to working interfaces." src="assets/banner-dark.png" width="100%">
 </picture>
 

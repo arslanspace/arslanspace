@@ -1,10 +1,10 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-motion.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-motion.svg">
-  <img alt="Arslan Khalid, Senior Product Designer &amp; Builder. From product thinking to working interfaces." src="assets/banner-dark.svg" width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/banner-light.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-motion.webp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light-motion.webp">
+  <img alt="Arslan Khalid, Senior Product Designer &amp; Builder. From product thinking to working interfaces." src="assets/banner-dark.png" width="100%">
 </picture>
 
 **Senior Product Designer & Builder** · 6+ years of product design · Islamabad, Pakistan
@@ -37,14 +37,17 @@ focus:
 ## My Toolkit
 
 <p>
-  <img src="assets/tools/figma.svg" alt="Figma" title="Figma" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/tools/photoshop.svg" alt="Photoshop" title="Photoshop" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/tools/illustrator.svg" alt="Illustrator" title="Illustrator" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/tools/webflow.svg" alt="Webflow" title="Webflow" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/tools/javascript.svg" alt="JavaScript" title="JavaScript" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/tools/nextjs.svg" alt="Next.js" title="Next.js" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/tools/claude.svg" alt="Claude" title="Claude" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/tools/vscode.svg" alt="VS Code" title="VS Code" width="32" height="32">
+  <img src="assets/tools/figma-normalized.png" alt="Figma" title="Figma" width="38" height="38">&nbsp;
+  <img src="assets/tools/photoshop-normalized.png" alt="Photoshop" title="Photoshop" width="38" height="38">&nbsp;
+  <img src="assets/tools/illustrator-normalized.png" alt="Illustrator" title="Illustrator" width="38" height="38">&nbsp;
+  <img src="assets/tools/aftereffects-normalized.png" alt="After Effects" title="After Effects" width="38" height="38">&nbsp;
+  <img src="assets/tools/framer-normalized.png" alt="Framer" title="Framer" width="38" height="38">&nbsp;
+  <img src="assets/tools/webflow-normalized.png" alt="Webflow" title="Webflow" width="38" height="38">&nbsp;
+  <img src="assets/tools/javascript-normalized.png" alt="JavaScript" title="JavaScript" width="38" height="38">&nbsp;
+  <img src="assets/tools/nextjs-normalized.png" alt="Next.js" title="Next.js" width="38" height="38">&nbsp;
+  <img src="assets/tools/chatgpt-normalized.png" alt="ChatGPT" title="ChatGPT" width="38" height="38">&nbsp;
+  <img src="assets/tools/claude-normalized.png" alt="Claude" title="Claude" width="38" height="38">&nbsp;
+  <img src="assets/tools/vscode-normalized.png" alt="VS Code" title="VS Code" width="38" height="38">
 </p>
 
 | Area | Tools & skills |

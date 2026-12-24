@@ -1,0 +1,4 @@
+Original tool marks, used to identify the listed products. No affiliation or endorsement implied.
+Figma, Photoshop, Illustrator, JavaScript, Next.js and VS Code: Devicon MIT-licensed repository (pinned commit), unchanged vector assets: https://github.com/devicons/devicon/tree/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons
+Webflow standalone blue W: https://dhygzobemt712.cloudfront.net/Mark/Mark_Logo_Blue.svg (official brand assets: https://brand.webflow.com/brand-assets)
+Claude original icon: https://claude.com/icon.svg
